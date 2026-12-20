@@ -12,6 +12,6 @@
     "start": "npm --prefix server run start",
     "build": "npm --prefix client run build",
     "seed": "npm --prefix server run seed",
-    "install:all": "npm --prefix server install && npm --prefix client install"
+    "install:all": "npm --prefix server install && npm --prefix client install --include=dev"
   }
 }
