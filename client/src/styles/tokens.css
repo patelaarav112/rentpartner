@@ -1,0 +1,45 @@
+:root {
+  /* Core Palette — Warm Architectural Almanac */
+  --paper: #f6f2ea;
+  --paper-deep: #ede7db;
+  --chalk: #fffdf9;
+  --ink: #181615;
+  --ink-soft: #433f3a;
+  --ink-muted: #70695f;
+  --rule: #ddd4c4;
+  --rule-strong: #c5b9a3;
+
+  /* Single Brand Accent + Semantic Match Tone */
+  --terracotta: #c8553d;
+  --terracotta-dark: #a6412d;
+  --terracotta-wash: #f9ebe6;
+  --sage: #2f5d46;
+  --sage-wash: #e6efe9;
+  --ochre: #9c6a12;
+  --ochre-wash: #f8eed9;
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Layout */
+  --container-max: 1240px;
+  --nav-height: 72px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Elevation — warm hairline shadows */
+  --shadow-card: 0 2px 0 rgba(24, 22, 21, 0.05), 0 12px 28px -18px rgba(24, 22, 21, 0.18);
+  --shadow-float: 0 4px 0 rgba(24, 22, 21, 0.06), 0 22px 44px -20px rgba(24, 22, 21, 0.25);
+  --shadow-pop: 0 16px 36px -14px rgba(24, 22, 21, 0.28);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms var(--ease-out);
+  --t-med: 280ms var(--ease-out);
+}
